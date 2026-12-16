@@ -37,11 +37,11 @@ mini-drive-umkm/
 │
 ├── screenshots/
 │   ├── README.md
-│   ├── 01-bucket.png
-│   ├── 02-upload.png
-│   ├── 03-list-objects.png
-│   ├── 04-get-object.png
-│   └── 05-presigned-url.png
+│   ├── bucket.png
+│   ├── upload-foto.png
+│   ├── list-objects.png
+│   ├── get-object.png
+│   └── presigned-url.png
 │
 └── README.md
 ```
@@ -84,10 +84,10 @@ Tautan video demonstrasi akan ditambahkan setelah proses perekaman dan pengedita
 
 ## Anggota Kelompok 2
 
-1. [Nama Anggota 1]
-2. [Nama Anggota 2]
-3. [Nama Anggota 3]
-4. [Nama Anggota 4]
+1. Arafah Salsabila R.P (2403010104)
+2. Rendi Aditya Saputra (2403010103)
+3. Daffa Jauhar Ramdani (2403010102)
+4. Noneng Rianti (2403010080)
 
 ## Pernyataan Penggunaan AI
 
